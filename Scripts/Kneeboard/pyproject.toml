@@ -1,0 +1,22 @@
+[project]
+name = "kneeboard"
+version = "0.1.0"
+description = "Render per-aircraft kneeboard pages for Flashpoint Levant"
+requires-python = ">=3.12"
+dependencies = [
+    "lupa>=2.8",
+    "pillow>=12",
+    "pyoxipng>=9",
+]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.17.6",
+    "ty>=1.1.0",
+]
+
+[tool.uv]
+package = false
+
+[tool.ruff.lint.isort]
+known-first-party = ["render_kneeboard"]
